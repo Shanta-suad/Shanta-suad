@@ -15,7 +15,7 @@ DOI: [10.1109/icece64886.2024.11024798](https://doi.org/10.1109/icece64886.2024.
 ## 🚀 Projects
 
 - **[কাছের লোক (Kacher Lok)](https://github.com/Shanta-suad/kacher-lok)** — a verified two-sided platform connecting day labourers and skilled workers with people who need work done, across all 64 districts of Bangladesh. Both workers and hirers are identity-verified (live selfie + NID card photos, admin-only), with hire records kept for accountability and a call-based model so workers need no smartphone. Working web prototype, free-first launch phase (January 2027).
-- **Baby Pulmo** — AI healthcare project, selected for the Final Round of the International AI Builders Congress 2026 (Idea to Unicorn).
+- **[Baby Pulmo](https://babypulmo.com/)** — an AI-assisted cough-screening prototype for children under five in rural Bangladesh, built with my team to help caregivers recognise when a coughing child needs a health worker. The planned flow: a caregiver sends a 30-second cough recording (WhatsApp planned), breathing rate is checked against WHO IMCI fast-breathing thresholds, a cough model suggests a class, and severity is decided by fixed WHO-based rules — never AI-written medical advice — with guidance given in Bangla and severe cases referred to a health worker. Working today: in-browser cough-presence checking, rule-based urgency, draft Bangla guidance text, and demo health-worker alerts. Still in progress: the illness-recognition cough model, WhatsApp screening, Bangla audio, and clinician review; it is a prototype, not a medical device, and is not yet available to caregivers. Selected for the Final Round of the International AI Builders Congress 2026 (Idea to Unicorn) and received a Certificate of Participation.
 
 ## 🛠️ Skills
 
